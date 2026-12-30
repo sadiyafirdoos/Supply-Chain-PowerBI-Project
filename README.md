@@ -42,5 +42,9 @@ The dashboard helps users understand business performance, monitor delivery oper
 ## Conclusion
 This project demonstrates practical knowledge of data analysis, data visualization and business intelligence using Microsoft Power BI.
 
+## Dashboard Preview
+
+![Supply Chain Dashboard](Dashboard_Screenshot.png)
+
 ## Author
 Aspiring Data Science and Machine Learning Engineer.
